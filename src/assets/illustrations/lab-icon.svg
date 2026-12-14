@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" fill="none">
+  <rect width="80" height="80" rx="20" fill="#eff6ff"/>
+  <!-- Erlenmeyer Flask -->
+  <path d="M 36 22 L 44 22 L 44 32 L 56 54 C 58 58, 55 62, 50 62 L 30 62 C 25 62, 22 58, 24 54 L 36 32 Z" 
+        fill="#3b82f6" fill-opacity="0.15" stroke="#2563eb" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Liquid inside flask -->
+  <path d="M 27 50 L 53 50 C 51 55, 48 59, 45 60 L 35 60 C 32 59, 29 55, 27 50 Z" 
+        fill="#3b82f6"/>
+  <!-- Bubbles -->
+  <circle cx="36" cy="44" r="2.5" fill="#60a5fa"/>
+  <circle cx="43" cy="40" r="1.5" fill="#93c5fd"/>
+  <circle cx="40" cy="53" r="2" fill="#ffffff" opacity="0.8"/>
+  <!-- Rim -->
+  <line x1="33" y1="22" x2="47" y2="22" stroke="#2563eb" stroke-width="3" stroke-linecap="round"/>
+</svg>

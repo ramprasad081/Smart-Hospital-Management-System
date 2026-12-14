@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <defs>
+    <linearGradient id="avatarBg" x1="0" y1="0" x2="120" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ccfbf1"/>
+      <stop offset="100%" stop-color="#99f6e4"/>
+    </linearGradient>
+  </defs>
+  <!-- Background circle -->
+  <circle cx="60" cy="60" r="58" fill="url(#avatarBg)" stroke="#14b8a6" stroke-width="2"/>
+  
+  <!-- Doctor coat / shoulders -->
+  <path d="M 22 108 C 22 88, 38 78, 60 78 C 82 78, 98 88, 98 108 Z" fill="#0f766e"/>
+  <!-- Doctor White Lab Coat Lapels -->
+  <path d="M 42 78 L 60 102 L 78 78 Z" fill="#0d9488"/>
+  <path d="M 28 108 L 44 80 L 60 108 Z" fill="#f8fafc"/>
+  <path d="M 92 108 L 76 80 L 60 108 Z" fill="#f8fafc"/>
+  
+  <!-- Stethoscope on neck -->
+  <path d="M 45 80 C 45 92, 50 96, 56 96 C 60 96, 62 93, 62 90" stroke="#334155" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <circle cx="62" cy="91" r="3.5" fill="#0284c7"/>
+
+  <!-- Neck -->
+  <rect x="52" y="58" width="16" height="20" rx="4" fill="#fed7aa"/>
+
+  <!-- Head -->
+  <ellipse cx="60" cy="48" rx="18" ry="20" fill="#ffedd5"/>
+  
+  <!-- Hair -->
+  <path d="M 42 46 C 42 30, 48 24, 60 24 C 72 24, 78 30, 78 46 C 74 38, 68 34, 60 34 C 50 34, 46 38, 42 46 Z" fill="#1e293b"/>
+
+  <!-- Friendly Face features -->
+  <circle cx="53" cy="48" r="2" fill="#334155"/>
+  <circle cx="67" cy="48" r="2" fill="#334155"/>
+  <path d="M 55 56 C 57 59, 63 59, 65 56" stroke="#ea580c" stroke-width="2" stroke-linecap="round" fill="none"/>
+</svg>

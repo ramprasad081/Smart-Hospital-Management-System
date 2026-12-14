@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" fill="none" class="w-full h-full">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="400" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f766e" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#0d9488" stop-opacity="0.03"/>
+    </linearGradient>
+    <linearGradient id="primaryTeal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d9488"/>
+      <stop offset="100%" stop-color="#0f766e"/>
+    </linearGradient>
+    <linearGradient id="pulseGlow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#14b8a6"/>
+      <stop offset="50%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+    <filter id="softShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0f766e" flood-opacity="0.15"/>
+    </filter>
+  </defs>
+
+  <!-- Background decorative cards -->
+  <rect x="15" y="15" width="370" height="210" rx="16" fill="url(#bgGrad)" stroke="#14b8a6" stroke-opacity="0.2" stroke-width="1.5"/>
+
+  <!-- Glowing pulse chart line in the background -->
+  <path d="M 35 150 L 95 150 L 115 115 L 130 170 L 150 90 L 168 160 L 182 140 L 205 150 L 365 150" 
+        stroke="url(#pulseGlow)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/>
+
+  <!-- Healthcare Shield -->
+  <g transform="translate(45, 40)" filter="url(#softShadow)">
+    <path d="M 35 10 C 58 10, 68 2, 70 0 C 72 2, 82 10, 105 10 C 105 50, 85 85, 70 95 C 55 85, 35 50, 35 10 Z" 
+          fill="url(#primaryTeal)" stroke="#ffffff" stroke-width="2"/>
+    <!-- Cross on shield -->
+    <path d="M 70 30 L 70 65 M 52 48 L 88 48" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Stethoscope / Heart visual -->
+  <g transform="translate(190, 35)" filter="url(#softShadow)">
+    <!-- Clipboard card -->
+    <rect x="30" y="5" width="130" height="150" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+    <rect x="65" y="0" width="60" height="14" rx="4" fill="#0d9488"/>
+    
+    <!-- Checklist items inside clipboard -->
+    <circle cx="50" cy="35" r="5" fill="#14b8a6"/>
+    <rect x="65" y="32" width="75" height="6" rx="3" fill="#cbd5e1"/>
+    
+    <circle cx="50" cy="60" r="5" fill="#14b8a6"/>
+    <rect x="65" y="57" width="60" height="6" rx="3" fill="#cbd5e1"/>
+
+    <circle cx="50" cy="85" r="5" fill="#14b8a6"/>
+    <rect x="65" y="82" width="80" height="6" rx="3" fill="#cbd5e1"/>
+
+    <circle cx="50" cy="110" r="5" fill="#10b981"/>
+    <rect x="65" y="107" width="50" height="6" rx="3" fill="#cbd5e1"/>
+
+    <!-- Small badge in clipboard -->
+    <rect x="50" y="130" width="90" height="15" rx="7.5" fill="#ccfbf1"/>
+    <text x="95" y="141" font-size="8" font-family="sans-serif" font-weight="bold" fill="#0f766e" text-anchor="middle">VERIFIED RECORD</text>
+  </g>
+
+  <!-- Floating Doctor Pill / Heart Badge -->
+  <g transform="translate(145, 120)" filter="url(#softShadow)">
+    <circle cx="28" cy="28" r="26" fill="#ffffff" stroke="#14b8a6" stroke-width="2"/>
+    <!-- Heart pulse icon inside circle -->
+    <path d="M 18 28 L 22 28 L 25 21 L 28 35 L 32 23 L 35 30 L 38 28" 
+          stroke="#0d9488" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Small floating sparkle / plus dots -->
+  <path d="M 330 35 L 330 45 M 325 40 L 335 40" stroke="#0d9488" stroke-width="2" stroke-linecap="round"/>
+  <path d="M 40 185 L 40 195 M 35 190 L 45 190" stroke="#06b6d4" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="360" cy="100" r="3" fill="#14b8a6" opacity="0.6"/>
+  <circle cx="30" cy="110" r="3" fill="#3b82f6" opacity="0.5"/>
+</svg>

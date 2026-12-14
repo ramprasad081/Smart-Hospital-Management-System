@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 140" fill="none">
+  <!-- Calendar Body -->
+  <rect x="25" y="25" width="110" height="95" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <!-- Top header -->
+  <path d="M 25 39 C 25 31.27, 31.27 25, 39 25 L 121 25 C 128.73 25, 135 31.27, 135 39 L 135 50 L 25 50 Z" fill="#0d9488"/>
+  <!-- Rings -->
+  <rect x="45" y="15" width="8" height="18" rx="4" fill="#0f766e"/>
+  <rect x="107" y="15" width="8" height="18" rx="4" fill="#0f766e"/>
+  
+  <!-- Calendar Grid dots -->
+  <circle cx="45" cy="70" r="4" fill="#e2e8f0"/>
+  <circle cx="70" cy="70" r="4" fill="#e2e8f0"/>
+  <circle cx="95" cy="70" r="4" fill="#e2e8f0"/>
+  <circle cx="120" cy="70" r="4" fill="#14b8a6"/>
+
+  <circle cx="45" cy="90" r="4" fill="#e2e8f0"/>
+  <circle cx="70" cy="90" r="4" fill="#14b8a6"/>
+  <circle cx="95" cy="90" r="4" fill="#e2e8f0"/>
+  <circle cx="120" cy="90" r="4" fill="#e2e8f0"/>
+
+  <circle cx="45" cy="105" r="3" fill="#e2e8f0"/>
+  <circle cx="70" cy="105" r="3" fill="#e2e8f0"/>
+
+  <!-- Star / checkmark highlight -->
+  <circle cx="95" cy="90" r="12" fill="#ccfbf1" stroke="#0d9488" stroke-width="1.5"/>
+  <path d="M 91 90 L 94 93 L 99 87" stroke="#0d9488" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
