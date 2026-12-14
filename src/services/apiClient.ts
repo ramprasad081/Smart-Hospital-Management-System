@@ -1,12 +1,23 @@
 import axios from 'axios'
+import { githubPagesMockAdapter } from './githubPagesMockAdapter'
 
 export const AUTH_TOKEN_KEY = 'medicare_auth_token'
+
+export function isGitHubPagesDemoMode(): boolean {
+  if (typeof window === 'undefined') return false
+  const envUrl = import.meta.env.VITE_API_URL
+  const hasExternalBackend = Boolean(
+    envUrl && envUrl !== '/api' && !envUrl.includes('localhost'),
+  )
+  return window.location.hostname.endsWith('.github.io') && !hasExternalBackend
+}
 
 export const apiClient = axios.create({
   baseURL: import.meta.env.VITE_API_URL ?? '/api',
   headers: {
     'Content-Type': 'application/json',
   },
+  ...(isGitHubPagesDemoMode() ? { adapter: githubPagesMockAdapter } : {}),
 })
 
 // Attach Bearer token to all outgoing requests if stored in localStorage

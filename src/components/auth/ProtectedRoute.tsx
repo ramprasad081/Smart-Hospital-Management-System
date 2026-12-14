@@ -16,7 +16,24 @@ export function ProtectedRoute({ allowedRoles, children }: ProtectedRouteProps) 
   const location = useLocation()
   const { data: apiHealth, isPending: isHealthPending, isError: isHealthError } = useApiHealth()
 
-  if (isLoading || isHealthPending) {
+  if (isLoading) {
+    return (
+      <div className="space-y-4 py-8">
+        <Skeleton className="h-8 w-48" />
+        <Skeleton className="h-32 w-full" />
+        <Skeleton className="h-24 w-full" />
+      </div>
+    )
+  }
+
+  if (!isAuthenticated || !user) {
+    if (!isHealthPending && isHealthError) {
+      return <NetworkErrorPage />
+    }
+    return <Navigate to="/login" state={{ from: location }} replace />
+  }
+
+  if (isHealthPending) {
     return (
       <div className="space-y-4 py-8">
         <Skeleton className="h-8 w-48" />
@@ -28,10 +45,6 @@ export function ProtectedRoute({ allowedRoles, children }: ProtectedRouteProps) 
 
   if (isHealthError || !apiHealth) {
     return <NetworkErrorPage />
-  }
-
-  if (!isAuthenticated || !user) {
-    return <Navigate to="/login" state={{ from: location }} replace />
   }
 
   if (allowedRoles && !allowedRoles.includes(user.role)) {
